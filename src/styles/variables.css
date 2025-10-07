@@ -1,0 +1,20 @@
+/* src/styles/variables.css */
+:root {
+  --primary-color: #4CAF50;
+  --secondary-color: #FF9800;
+  --bg-color: #f5f5f5;
+  --text-color: #333;
+
+  --font-small: 14px;
+  --font-medium: 16px;
+  --font-large: 24px;
+
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 32px;
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+}
